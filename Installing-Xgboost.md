@@ -1,6 +1,3 @@
-Installing Xgboost 
-=====================
-
 > Make sure that python version is 2.7.13 (instead of 2.7.8) by checking python --version in Anaconda
 
 > conda update conda
